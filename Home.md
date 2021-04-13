@@ -1,1 +1,1 @@
-Hola
+Hola,El día 14 de abril empezamos las clases,El mes de abril es gratis los demas cuestan 1,50 al mes ya cuando pase el mes de abril os voy a enviar mi cuenta de paypal
